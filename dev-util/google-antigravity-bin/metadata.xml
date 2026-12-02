@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>melynx@gmail.com</email>
+		<name>Chua Zheng Leong</name>
+	</maintainer>
+	<longdescription>
+		Google Antigravity desktop app ("Antigravity 2.0"), an Electron
+		platform for working with coding agents. Repackaged from the
+		upstream Linux deb, whose SHA-512 is published in the app's
+		electron-updater manifest. The in-app updater is left inert; updates
+		arrive by bumping this ebuild. Named -bin so it does not collide with
+		::guru's dev-util/google-antigravity, which repackages the tarball.
+	</longdescription>
+	<upstream>
+		<changelog>https://antigravity.google/docs/changelog</changelog>
+		<doc>https://antigravity.google/docs</doc>
+	</upstream>
+</pkgmetadata>
